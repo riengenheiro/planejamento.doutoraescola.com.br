@@ -33,6 +33,12 @@ const FinalCTA = () => {
 
               <a
                 href={CHECKOUT_URL}
+                target="_self"
+                rel="noopener noreferrer"
+                onClick={(e) => {
+                  e.preventDefault()
+                  window.location.assign(CHECKOUT_URL)
+                }}
                 className="w-full md:w-auto bg-white text-red-600 hover:bg-gray-100 font-black text-xl md:text-2xl py-6 px-12 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 inline-flex items-center justify-center gap-3"
               >
                 <Zap className="w-6 h-6" />

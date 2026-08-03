@@ -58,9 +58,15 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* CTA Principal */}
+            {/* CTA Principal → checkout direto */}
             <a
               href={CHECKOUT_URL}
+              target="_self"
+              rel="noopener noreferrer"
+              onClick={(e) => {
+                e.preventDefault()
+                window.location.assign(CHECKOUT_URL)
+              }}
               className="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold text-xl py-5 px-8 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 animate-pulse-slow"
             >
               🎯 QUERO MEU ACESSO AGORA

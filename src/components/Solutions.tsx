@@ -70,9 +70,15 @@ const Solutions = () => {
             </p>
             <a
               href={CHECKOUT_URL}
+              target="_self"
+              rel="noopener noreferrer"
+              onClick={(e) => {
+                e.preventDefault()
+                window.location.assign(CHECKOUT_URL)
+              }}
               className="inline-block bg-white text-primary-700 hover:bg-gray-100 font-bold text-xl py-4 px-8 rounded-xl shadow-xl transform hover:scale-105 transition-all duration-200"
             >
-              VER PLANOS E PREÇOS →
+              QUERO GARANTIR MEU ACESSO →
             </a>
           </div>
         </div>
