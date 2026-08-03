@@ -1,10 +1,7 @@
 import { CheckCircle, Star, CreditCard } from 'lucide-react'
+import { CHECKOUT_URL } from '../config/checkout'
 
 const Hero = () => {
-  const scrollToPricing = () => {
-    document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
   return (
     <section className="py-12 md:py-20 bg-gradient-to-br from-primary-50 via-white to-primary-50">
       <div className="container mx-auto px-4">
@@ -62,12 +59,12 @@ const Hero = () => {
             </div>
 
             {/* CTA Principal */}
-            <button
-              onClick={scrollToPricing}
-              className="w-full bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold text-xl py-5 px-8 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 animate-pulse-slow"
+            <a
+              href={CHECKOUT_URL}
+              className="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold text-xl py-5 px-8 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 animate-pulse-slow"
             >
               🎯 QUERO MEU ACESSO AGORA
-            </button>
+            </a>
 
             {/* Trust badges */}
             <div className="flex flex-col items-center gap-2 text-sm text-gray-600 text-center">
@@ -100,27 +97,17 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Imagem Hero - coloque hero.jpg ou hero.png na pasta public/ */}
+          {/* Imagem Hero */}
           <div className="relative">
             <div className="relative bg-gradient-to-br from-primary-100 to-primary-200 rounded-3xl p-8 shadow-2xl">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden border-4 border-primary-300">
                 <img
-                  src="/hero.jpg"
+                  src="/hero.webp"
                   alt="Curso de Planejamento BNCC - Doutora Escola"
                   className="w-full h-full object-cover absolute inset-0"
-                  onError={(e) => {
-                    e.currentTarget.style.display = 'none'
-                    const fallback = e.currentTarget.parentElement?.querySelector('.hero-fallback') as HTMLElement
-                    if (fallback) fallback.classList.remove('hidden')
-                  }}
+                  width={600}
+                  height={800}
                 />
-                <div className="hero-fallback hidden absolute inset-0 bg-white/90 rounded-2xl flex items-center justify-center border-4 border-dashed border-primary-300">
-                  <div className="text-center p-6 text-gray-600">
-                    <div className="text-5xl mb-3">📚</div>
-                    <div className="font-bold text-primary-700">hero.jpg</div>
-                    <div className="text-sm">na pasta public/</div>
-                  </div>
-                </div>
               </div>
               
               {/* Badges decorativos */}

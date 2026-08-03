@@ -1,10 +1,7 @@
 import { Clock, Zap, Shield } from 'lucide-react'
+import { CHECKOUT_URL } from '../config/checkout'
 
 const FinalCTA = () => {
-  const scrollToPricing = () => {
-    document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
   return (
     <section className="py-16 bg-gradient-to-b from-white to-gray-50">
       <div className="container mx-auto px-4">
@@ -34,13 +31,13 @@ const FinalCTA = () => {
                 </p>
               </div>
 
-              <button
-                onClick={scrollToPricing}
+              <a
+                href={CHECKOUT_URL}
                 className="w-full md:w-auto bg-white text-red-600 hover:bg-gray-100 font-black text-xl md:text-2xl py-6 px-12 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 inline-flex items-center justify-center gap-3"
               >
                 <Zap className="w-6 h-6" />
                 GARANTIR ACESSO POR R$ 197 (12x R$ 19,70)
-              </button>
+              </a>
 
               <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-sm opacity-95">
                 <div className="flex items-center gap-2">

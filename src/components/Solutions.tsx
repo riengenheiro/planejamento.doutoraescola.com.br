@@ -1,4 +1,5 @@
 import { CheckCircle, Zap } from 'lucide-react'
+import { CHECKOUT_URL } from '../config/checkout'
 
 const Solutions = () => {
   const solutions = [
@@ -23,10 +24,6 @@ const Solutions = () => {
       description: 'sem complicação ou incertezas',
     },
   ]
-
-  const scrollToPricing = () => {
-    document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })
-  }
 
   return (
     <section className="py-16 bg-gradient-to-b from-white to-primary-50">
@@ -71,12 +68,12 @@ const Solutions = () => {
             <p className="text-xl mb-8 opacity-95">
               Junte-se a +2.000 professores que já transformaram seu planejamento
             </p>
-            <button
-              onClick={scrollToPricing}
-              className="bg-white text-primary-700 hover:bg-gray-100 font-bold text-xl py-4 px-8 rounded-xl shadow-xl transform hover:scale-105 transition-all duration-200"
+            <a
+              href={CHECKOUT_URL}
+              className="inline-block bg-white text-primary-700 hover:bg-gray-100 font-bold text-xl py-4 px-8 rounded-xl shadow-xl transform hover:scale-105 transition-all duration-200"
             >
               VER PLANOS E PREÇOS →
-            </button>
+            </a>
           </div>
         </div>
       </div>

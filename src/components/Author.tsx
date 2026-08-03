@@ -17,26 +17,16 @@ const Author = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
-            {/* Foto da autora - coloque guaciara.jpg ou guaciara.png na pasta public/ */}
+            {/* Foto da autora */}
             <div className="relative">
               <div className="relative aspect-square rounded-3xl shadow-2xl overflow-hidden border-4 border-white bg-primary-200">
                 <img
-                  src="/guaciara.jpg"
+                  src="/guaciara-foto.webp"
                   alt="Dra. Guaciara Fornaciari - Doutora Escola"
                   className="w-full h-full object-cover absolute inset-0"
-                  onError={(e) => {
-                    e.currentTarget.style.display = 'none'
-                    const fallback = e.currentTarget.parentElement?.querySelector('.author-fallback') as HTMLElement
-                    if (fallback) fallback.classList.remove('hidden')
-                  }}
+                  width={800}
+                  height={800}
                 />
-                <div className="author-fallback hidden absolute inset-0 bg-gradient-to-br from-primary-200 to-primary-300 rounded-3xl flex items-center justify-center border-4 border-white">
-                  <div className="text-center p-6 text-gray-700">
-                    <div className="text-6xl mb-3">👩‍⚕️</div>
-                    <div className="font-bold text-primary-800">guaciara.jpg</div>
-                    <div className="text-sm">na pasta public/</div>
-                  </div>
-                </div>
               </div>
               
               {/* Badge decorativo */}

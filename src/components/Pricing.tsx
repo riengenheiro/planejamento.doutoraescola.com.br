@@ -1,4 +1,5 @@
 import { Check, Crown, Zap, Shield } from 'lucide-react'
+import { CHECKOUT_URL } from '../config/checkout'
 
 const Pricing = () => {
   const mainFeatures = [
@@ -135,10 +136,13 @@ const Pricing = () => {
                 </div>
 
                 {/* CTA */}
-                <button className="w-full bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold text-xl py-5 px-8 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 animate-pulse-slow">
+                <a
+                  href={CHECKOUT_URL}
+                  className="block w-full text-center bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold text-xl py-5 px-8 rounded-xl shadow-2xl transform hover:scale-105 transition-all duration-200 animate-pulse-slow"
+                >
                   <Zap className="inline w-6 h-6 mr-2" />
                   GARANTIR ACESSO COMPLETO AGORA
-                </button>
+                </a>
 
                 <p className="text-center text-sm text-gray-600 mt-4">
                   ✓ Acesso imediato após pagamento • Garantia de 7 dias
